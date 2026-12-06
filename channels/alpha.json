@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "channel": "alpha",
-  "full_version": "0.1.3-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.3-alpha/Global6000Trainer-Setup-0.1.3-alpha.exe",
-  "sha256": "5f6de52b13dd8492890b39069c164f89949a71812270ed579eae29a896f58cea",
-  "size": 17652005,
-  "notes": "- All texts in English\n- Update window always in the middle of the screen\n- About window opens only once\n- Release builds contain only committed code",
-  "published": "2026-12-06T17:57:09Z"
+  "full_version": "0.1.4-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.4-alpha/Global6000Trainer-Setup-0.1.4-alpha.exe",
+  "sha256": "4af3b0713bdf16c550ff1d48f02fb9c91e268f9986c7c7753690270e5be99236",
+  "size": 17750968,
+  "notes": "- Instructor station: local network only, devices are blocked for 10 minutes after 10 wrong access keys, longer access keys for new installations\n- Program icon",
+  "published": "2026-12-06T19:24:10Z"
  },
- "sig": "ko2HZOTCNcMUgPR9ZnNdOMGF2wnIpK7WugbHSgQOTGaEdskUeX8zP5N+6I1nKk0MmsAVU0IiXl6Bh6cRNsVoDQ=="
+ "sig": "o8r91x7GBNeKet9qD4dZQlRL2P0Ofg8nRDAwLUhAhawF+2R15V8Ip+vfMFmsWPf5qjQ5xm+IJSOuKJD+FP5uAw=="
 }
