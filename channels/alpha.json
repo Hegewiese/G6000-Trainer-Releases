@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "channel": "alpha",
-  "full_version": "0.1.5-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.5-alpha/Global6000Trainer-Setup-0.1.5-alpha.exe",
-  "sha256": "0a04b2c4755170cd1dbd9c61869d1b79183d6c4c3ca68c0349f2981b038136e3",
-  "size": 17816773,
-  "notes": "iPad finds the trainer PCs by itself. The connector window now always shows a QR code of the station address: scan it with the iPad camera. \"By name\" (g6000-<pc>.local) keeps working when the PC gets a new IP. Settings -> Trainer PC lists every trainer PC in the network and switches between them; the waiting screen offers the other PCs too. Opening the station without its access key now asks for the key instead of showing an error.",
-  "published": "2026-12-06T19:51:45Z"
+  "full_version": "0.1.6-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.6-alpha/Global6000Trainer-Setup-0.1.6-alpha.exe",
+  "sha256": "1b85e62ac87dc92e1897e1621296ad7f88963ccd99da2d5e94f1232ebe143f51",
+  "size": 17913797,
+  "notes": "Session: weather page (live weather, presets, METAR, custom weather, training scenarios); ILS/RNP starts now intercept the approach path from below",
+  "published": "2026-12-06T21:09:11Z"
  },
- "sig": "P7W0yH6guDtIll1oFmZBlqwpAnPoaN4qOlQi2Qr9SAPH9PbynEyQ1+hRAPO1KecY0ItnHDs1x+V4vI7D2aQcDg=="
+ "sig": "/RX1r2g7mbub7yg6WHYKHKcdrBC/lcWHOKI4jnaQOqTW7X3+QaHOfuptb845B7g1XQoZPidwZ5J4nIDkKzlxAw=="
 }
