@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "channel": "alpha",
-  "full_version": "0.1.1-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.1-alpha/Global6000Trainer-Setup-0.1.1-alpha.exe",
-  "sha256": "141e3decba89502ca5a97eed628fb6e9eab10ff6efc5616dd3c3f4904c171077",
-  "size": 17650831,
-  "notes": "Test-Update: pr\u00fcft den automatischen Updater.",
-  "published": "2026-12-06T16:58:03Z"
+  "full_version": "0.1.2-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.2-alpha/Global6000Trainer-Setup-0.1.2-alpha.exe",
+  "sha256": "41f3173eb3b0a92d4cdc7aed67d43cf148c645391492e5f19e4474c6f5a3df34",
+  "size": 17661223,
+  "notes": "- Update-Fenster und \u00dcber-Fenster erscheinen zentriert\n- Versionsnummer in den Settings der Instructor Station (iPad)\n- Updates werden schneller erkannt (GitHub-API statt CDN-Zwischenspeicher)",
+  "published": "2026-12-06T17:15:47Z"
  },
- "sig": "k1rkq+IO6cT79r4tQEf3651Y0Y6AOIkdN+RjAXsiO2eexElFCi4zG9xiXdjbpe0OHeVCB4CKVj3/kC4a+i6XAA=="
+ "sig": "1gb+Op1ca6sXHOFQ/ou6Rt5W4pHb+fB2zVfspMvNQH+NFnGy+dHgdZAWpMNId2yK/eZuSTxJFz/cFVzDCIRyCw=="
 }
