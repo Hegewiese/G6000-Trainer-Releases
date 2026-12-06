@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "channel": "alpha",
-  "full_version": "0.1.4-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.4-alpha/Global6000Trainer-Setup-0.1.4-alpha.exe",
-  "sha256": "4af3b0713bdf16c550ff1d48f02fb9c91e268f9986c7c7753690270e5be99236",
-  "size": 17750968,
-  "notes": "- Instructor station: local network only, devices are blocked for 10 minutes after 10 wrong access keys, longer access keys for new installations\n- Program icon",
-  "published": "2026-12-06T19:24:10Z"
+  "full_version": "0.1.5-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.5-alpha/Global6000Trainer-Setup-0.1.5-alpha.exe",
+  "sha256": "0a04b2c4755170cd1dbd9c61869d1b79183d6c4c3ca68c0349f2981b038136e3",
+  "size": 17816773,
+  "notes": "iPad finds the trainer PCs by itself. The connector window now always shows a QR code of the station address: scan it with the iPad camera. \"By name\" (g6000-<pc>.local) keeps working when the PC gets a new IP. Settings -> Trainer PC lists every trainer PC in the network and switches between them; the waiting screen offers the other PCs too. Opening the station without its access key now asks for the key instead of showing an error.",
+  "published": "2026-12-06T19:51:45Z"
  },
- "sig": "o8r91x7GBNeKet9qD4dZQlRL2P0Ofg8nRDAwLUhAhawF+2R15V8Ip+vfMFmsWPf5qjQ5xm+IJSOuKJD+FP5uAw=="
+ "sig": "P7W0yH6guDtIll1oFmZBlqwpAnPoaN4qOlQi2Qr9SAPH9PbynEyQ1+hRAPO1KecY0ItnHDs1x+V4vI7D2aQcDg=="
 }
