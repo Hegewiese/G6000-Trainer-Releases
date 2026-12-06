@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "channel": "alpha",
-  "full_version": "0.1.0-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.0-alpha/Global6000Trainer-Setup-0.1.0-alpha.exe",
-  "sha256": "a93585792e57ed2bad40c5f7e4811fe7655652fd26c6a2552ec6686df2903648",
-  "size": 17658054,
-  "notes": "Erste Alpha-Version des Global 6000 Trainer Station.",
-  "published": "2026-12-06T16:56:31Z"
+  "full_version": "0.1.1-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.1-alpha/Global6000Trainer-Setup-0.1.1-alpha.exe",
+  "sha256": "141e3decba89502ca5a97eed628fb6e9eab10ff6efc5616dd3c3f4904c171077",
+  "size": 17650831,
+  "notes": "Test-Update: pr\u00fcft den automatischen Updater.",
+  "published": "2026-12-06T16:58:03Z"
  },
- "sig": "bKiNpE8ZZskAm7fiwGjql06mGgFWD2mq+52atJpSG6HjWmu7t9tOD98pPh4gVAHPUVOv66zhDN55lKFydOoRDg=="
+ "sig": "k1rkq+IO6cT79r4tQEf3651Y0Y6AOIkdN+RjAXsiO2eexElFCi4zG9xiXdjbpe0OHeVCB4CKVj3/kC4a+i6XAA=="
 }
