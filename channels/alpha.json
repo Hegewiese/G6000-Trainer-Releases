@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "channel": "alpha",
-  "full_version": "0.1.6-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.6-alpha/Global6000Trainer-Setup-0.1.6-alpha.exe",
-  "sha256": "1b85e62ac87dc92e1897e1621296ad7f88963ccd99da2d5e94f1232ebe143f51",
-  "size": 17913797,
-  "notes": "Session: weather page (live weather, presets, METAR, custom weather, training scenarios); ILS/RNP starts now intercept the approach path from below",
-  "published": "2026-12-06T21:09:11Z"
+  "full_version": "0.1.7-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.7-alpha/Global6000Trainer-Setup-0.1.7-alpha.exe",
+  "sha256": "0467894d8f332091b088e2ecbf9c6c91268b2f326ceef48c07bc29272f31376a",
+  "size": 18070173,
+  "notes": "- Live weather map: land, water, lakes and shorelines under the weather layers; shorelines stay visible above the cloud cover.\n- Approach starts in the air: ALT (or VS) is selected before the autopilot engages, so the AP no longer pitches up on a stale reference after the resume.\n- Approach starts: thrust levers that read idle at the resume are set back to the placement's thrust.\n- Overview map: zooming keeps the aircraft at its place on the screen; after a pinch one finger drags on.\n- iPad: an airport opened by hand is no longer pulled back to the shared selection.",
+  "published": "2026-12-08T20:44:26Z"
  },
- "sig": "/RX1r2g7mbub7yg6WHYKHKcdrBC/lcWHOKI4jnaQOqTW7X3+QaHOfuptb845B7g1XQoZPidwZ5J4nIDkKzlxAw=="
+ "sig": "smgJkRno2lQgC2db9OnLNSnVnGa/a3zklOlN4bpfogoC7zOUo2btwgyj6i5XgwJeW/GQuo5hmWw8IJXCpWAABA=="
 }
