@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "channel": "alpha",
-  "full_version": "0.1.7-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.7-alpha/Global6000Trainer-Setup-0.1.7-alpha.exe",
-  "sha256": "0467894d8f332091b088e2ecbf9c6c91268b2f326ceef48c07bc29272f31376a",
-  "size": 18070173,
-  "notes": "- Live weather map: land, water, lakes and shorelines under the weather layers; shorelines stay visible above the cloud cover.\n- Approach starts in the air: ALT (or VS) is selected before the autopilot engages, so the AP no longer pitches up on a stale reference after the resume.\n- Approach starts: thrust levers that read idle at the resume are set back to the placement's thrust.\n- Overview map: zooming keeps the aircraft at its place on the screen; after a pinch one finger drags on.\n- iPad: an airport opened by hand is no longer pulled back to the shared selection.",
-  "published": "2026-12-08T20:44:26Z"
+  "full_version": "0.1.8-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.8-alpha/Global6000Trainer-Setup-0.1.8-alpha.exe",
+  "sha256": "f96378e428bd93922bffdeb98627a50813a4ee88a20ede78ea759ef00a811f4a",
+  "size": 18151442,
+  "notes": "- New synoptic page \"Pneumatic\" with a BLEED view (line pressures as a colour scale, valves, crossbleed, anti-ice, starters, APU) and an ECS view (packs, trim air, ram air, zone and duct temperatures, cabin pressure), laid out like the aircraft EFB page.\n- 49 air-conditioning and bleed circuit breakers can be pulled from the trainer, each shown on its component on the pneumatic page.\n- New failure group \"Pneumatic / ECS\" with 12 scenarios: pack controller failures, stuck bleed, HP and crossbleed valves, ram air and trim air valves, and cowl anti-ice valves. Valve failures stay silent until the pilot moves the matching switch, as in the aircraft.\n- Failure programs: several scenarios can now run together, and a follow-up failure can be armed when an earlier one triggers. Programs can be built, saved and deleted on the web page. The failure menu starts with Direct / Random / Program.\n- Custom weather: icing level and altitude band can be set in the editor; the METAR shows a remark for it.",
+  "published": "2026-12-09T22:40:38Z"
  },
- "sig": "smgJkRno2lQgC2db9OnLNSnVnGa/a3zklOlN4bpfogoC7zOUo2btwgyj6i5XgwJeW/GQuo5hmWw8IJXCpWAABA=="
+ "sig": "JxItxQ45bR++Zc8JVsYIgjIuS4NMnA+vYaXHvsiD9P3/q+pax9fX5MM8rbD/86ywM2TPlfBOfc3Rb3lszbAvBw=="
 }
