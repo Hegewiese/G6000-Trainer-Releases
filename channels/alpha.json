@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "channel": "alpha",
-  "full_version": "0.1.8-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.8-alpha/Global6000Trainer-Setup-0.1.8-alpha.exe",
-  "sha256": "f96378e428bd93922bffdeb98627a50813a4ee88a20ede78ea759ef00a811f4a",
-  "size": 18151442,
-  "notes": "- New synoptic page \"Pneumatic\" with a BLEED view (line pressures as a colour scale, valves, crossbleed, anti-ice, starters, APU) and an ECS view (packs, trim air, ram air, zone and duct temperatures, cabin pressure), laid out like the aircraft EFB page.\n- 49 air-conditioning and bleed circuit breakers can be pulled from the trainer, each shown on its component on the pneumatic page.\n- New failure group \"Pneumatic / ECS\" with 12 scenarios: pack controller failures, stuck bleed, HP and crossbleed valves, ram air and trim air valves, and cowl anti-ice valves. Valve failures stay silent until the pilot moves the matching switch, as in the aircraft.\n- Failure programs: several scenarios can now run together, and a follow-up failure can be armed when an earlier one triggers. Programs can be built, saved and deleted on the web page. The failure menu starts with Direct / Random / Program.\n- Custom weather: icing level and altitude band can be set in the editor; the METAR shows a remark for it.",
-  "published": "2026-12-09T22:40:38Z"
+  "full_version": "0.1.9-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.9-alpha/Global6000Trainer-Setup-0.1.9-alpha.exe",
+  "sha256": "c0ad2bda6b56d8d2d5f0a7a9c03362ce25d1d2605243cb3408e2d58263c7c228",
+  "size": 18152085,
+  "notes": "- Pneumatic / ECS: nine more failure scenarios: pack control valves and pack controller B (message while the pack keeps running), auto pressurisation fault, crossbleed fail message, wing anti-ice valves, left and right starter valve.\n- New failure area \"Pressurisation\".\n- All 49 air-conditioning and bleed breakers were checked in the simulator; the failure panel texts show the EICAS messages seen.",
+  "published": "2026-12-10T10:30:51Z"
  },
- "sig": "JxItxQ45bR++Zc8JVsYIgjIuS4NMnA+vYaXHvsiD9P3/q+pax9fX5MM8rbD/86ywM2TPlfBOfc3Rb3lszbAvBw=="
+ "sig": "5oX+Q2gkWY9mVnd/Cg761j1FWqpwiz0wrnFwYbNq6r+oNeT3bJIUyqrojzyanecwhoM0xvtv8eHkGiRYbpSGBw=="
 }
