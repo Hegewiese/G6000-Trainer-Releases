@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "channel": "alpha",
-  "full_version": "0.1.10-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.10-alpha/Global6000Trainer-Setup-0.1.10-alpha.exe",
-  "sha256": "686fe4fa64336eea8a572e03f711a9f0e86ce9a5d9e9d589cdceb46aa0e3792d",
-  "size": 18189113,
-  "notes": "- New Throttle page in Synoptics: throttle quadrant with lever states (idle, forward, max thrust, reverse), autothrottle state, live engine display and the aircraft's EICAS message list.\n- New failure areas \"Throttle / autothrottle\" and \"Flight controls & sensors\": autothrottle disconnect (the trainer never engages it), FADEC channel B, reverser cannot be selected, stab trim, pitch feel, pitot/TAT/AOA probes, hydraulic sensing and tripped breakers.\n- After a failure fires, the EICAS messages that appear are logged with their delay for the debriefing.",
-  "published": "2026-12-12T13:41:11Z"
+  "full_version": "0.1.11-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.11-alpha/Global6000Trainer-Setup-0.1.11-alpha.exe",
+  "sha256": "6e5fe2fad8e6b03ae9a91e9d17927411c67900aed9cba2bf9d853b9bd496d2fd",
+  "size": 18188086,
+  "notes": "- Throttle page: in free mode the autothrottle box, the engine run knobs and the throttle levers can be tapped to fail them (autothrottle disconnect, engine flameout, FADEC channel B, reverser blocked).\n- The airport and runway badge in the header of the system pages is gone.",
+  "published": "2026-12-12T19:20:10Z"
  },
- "sig": "DeeL4Zl3B8lFG25U3xZxiB6XsNji6/NeIMP5Qq/DzPuJLbzkOD+DqkNBuNmhTPHnEXZOMot4BNL0CrKaQhtsCQ=="
+ "sig": "64G0Ow1wzioMv5iaMq7bAcK3ZBOPovx8qM12kduxSLrDgZMT/cu3NwL0ohGbkE9a1q0Bd+48kq7EceplCAsdDQ=="
 }
