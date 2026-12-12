@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "channel": "alpha",
-  "full_version": "0.1.11-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.11-alpha/Global6000Trainer-Setup-0.1.11-alpha.exe",
-  "sha256": "6e5fe2fad8e6b03ae9a91e9d17927411c67900aed9cba2bf9d853b9bd496d2fd",
-  "size": 18188086,
-  "notes": "- Throttle page: in free mode the autothrottle box, the engine run knobs and the throttle levers can be tapped to fail them (autothrottle disconnect, engine flameout, FADEC channel B, reverser blocked).\n- The airport and runway badge in the header of the system pages is gone.",
-  "published": "2026-12-12T19:20:10Z"
+  "full_version": "0.1.12-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.12-alpha/Global6000Trainer-Setup-0.1.12-alpha.exe",
+  "sha256": "e3fdc4737d0eb2b5ecc47b9d36c3be31d1ba74ec48d87d5505757f398974e1b0",
+  "size": 18309829,
+  "notes": "Flight Controls page: top view of the aircraft with slats, flaps, spoilers, ailerons, elevators, rudder and gear, all exterior lights drawn on the aircraft (landing light PULSE, white or red beacon, taxi, recognition, wing, logo), a details view with the aircraft's own values (both channels per surface, hydraulic pressure, brake temperatures, autobrake, gear doors, speed limit), a recorder with event markers and CSV export, tap-to-fail for stab trim, pitch feel, slat/flap power and hydraulic transducers. Right aileron sign fixed (both ailerons showed the roll command).",
+  "published": "2026-12-12T20:58:57Z"
  },
- "sig": "64G0Ow1wzioMv5iaMq7bAcK3ZBOPovx8qM12kduxSLrDgZMT/cu3NwL0ohGbkE9a1q0Bd+48kq7EceplCAsdDQ=="
+ "sig": "XfvWAJaHR8JYw/ga8aGEvV88XXiHfhq1T6OurXyCQ3dllua/b7PGGmL63LgF0RrZ6tCK54alddzXSBvNrrT1DQ=="
 }
