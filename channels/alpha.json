@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "channel": "alpha",
-  "full_version": "0.1.9-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.9-alpha/Global6000Trainer-Setup-0.1.9-alpha.exe",
-  "sha256": "c0ad2bda6b56d8d2d5f0a7a9c03362ce25d1d2605243cb3408e2d58263c7c228",
-  "size": 18152085,
-  "notes": "- Pneumatic / ECS: nine more failure scenarios: pack control valves and pack controller B (message while the pack keeps running), auto pressurisation fault, crossbleed fail message, wing anti-ice valves, left and right starter valve.\n- New failure area \"Pressurisation\".\n- All 49 air-conditioning and bleed breakers were checked in the simulator; the failure panel texts show the EICAS messages seen.",
-  "published": "2026-12-10T10:30:51Z"
+  "full_version": "0.1.10-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.10-alpha/Global6000Trainer-Setup-0.1.10-alpha.exe",
+  "sha256": "686fe4fa64336eea8a572e03f711a9f0e86ce9a5d9e9d589cdceb46aa0e3792d",
+  "size": 18189113,
+  "notes": "- New Throttle page in Synoptics: throttle quadrant with lever states (idle, forward, max thrust, reverse), autothrottle state, live engine display and the aircraft's EICAS message list.\n- New failure areas \"Throttle / autothrottle\" and \"Flight controls & sensors\": autothrottle disconnect (the trainer never engages it), FADEC channel B, reverser cannot be selected, stab trim, pitch feel, pitot/TAT/AOA probes, hydraulic sensing and tripped breakers.\n- After a failure fires, the EICAS messages that appear are logged with their delay for the debriefing.",
+  "published": "2026-12-12T13:41:11Z"
  },
- "sig": "5oX+Q2gkWY9mVnd/Cg761j1FWqpwiz0wrnFwYbNq6r+oNeT3bJIUyqrojzyanecwhoM0xvtv8eHkGiRYbpSGBw=="
+ "sig": "DeeL4Zl3B8lFG25U3xZxiB6XsNji6/NeIMP5Qq/DzPuJLbzkOD+DqkNBuNmhTPHnEXZOMot4BNL0CrKaQhtsCQ=="
 }
