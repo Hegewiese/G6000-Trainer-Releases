@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "channel": "alpha",
-  "full_version": "0.1.12-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.12-alpha/Global6000Trainer-Setup-0.1.12-alpha.exe",
-  "sha256": "e3fdc4737d0eb2b5ecc47b9d36c3be31d1ba74ec48d87d5505757f398974e1b0",
-  "size": 18309829,
-  "notes": "Flight Controls page: top view of the aircraft with slats, flaps, spoilers, ailerons, elevators, rudder and gear, all exterior lights drawn on the aircraft (landing light PULSE, white or red beacon, taxi, recognition, wing, logo), a details view with the aircraft's own values (both channels per surface, hydraulic pressure, brake temperatures, autobrake, gear doors, speed limit), a recorder with event markers and CSV export, tap-to-fail for stab trim, pitch feel, slat/flap power and hydraulic transducers. Right aileron sign fixed (both ailerons showed the roll command).",
-  "published": "2026-12-12T20:58:57Z"
+  "full_version": "0.1.13-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.13-alpha/Global6000Trainer-Setup-0.1.13-alpha.exe",
+  "sha256": "29db7314bc7b40add3f3b196e015eebbbabd9b9b32ffc461cfef1ba1e829c387",
+  "size": 18307415,
+  "notes": "Throttle page: engine values (EPR, N1, ITT, N2, fuel flow, oil) and the checklist queue are shown from the aircraft's own data when the PFD page is not available. Flight Controls page: taxi switch lights drawn as on the aircraft (wing roots for TAXI, wingtips for WINGTIP), slats and flaps shown in degrees. The trainer now asks the simulator for all its readings again after a flight or aircraft load, so light and switch states no longer go stale.",
+  "published": "2026-12-12T21:26:23Z"
  },
- "sig": "XfvWAJaHR8JYw/ga8aGEvV88XXiHfhq1T6OurXyCQ3dllua/b7PGGmL63LgF0RrZ6tCK54alddzXSBvNrrT1DQ=="
+ "sig": "Bfz07TFAzX0+dAIWp8COjgEMHg62uqNa35g5QzhjAInRAga599dEdjK4DE66hr3r0cuMiJMSCW41dWNsNKEyBA=="
 }
