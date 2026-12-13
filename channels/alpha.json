@@ -1,13 +1,13 @@
 {
  "manifest": {
-  "version": "0.1.13",
+  "version": "0.1.15",
   "channel": "alpha",
-  "full_version": "0.1.13-alpha",
-  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.13-alpha/Global6000Trainer-Setup-0.1.13-alpha.exe",
-  "sha256": "29db7314bc7b40add3f3b196e015eebbbabd9b9b32ffc461cfef1ba1e829c387",
-  "size": 18307415,
-  "notes": "Throttle page: engine values (EPR, N1, ITT, N2, fuel flow, oil) and the checklist queue are shown from the aircraft's own data when the PFD page is not available. Flight Controls page: taxi switch lights drawn as on the aircraft (wing roots for TAXI, wingtips for WINGTIP), slats and flaps shown in degrees. The trainer now asks the simulator for all its readings again after a flight or aircraft load, so light and switch states no longer go stale.",
-  "published": "2026-12-12T21:26:23Z"
+  "full_version": "0.1.15-alpha",
+  "url": "https://github.com/Hegewiese/G6000-Trainer-Releases/releases/download/v0.1.15-alpha/Global6000Trainer-Setup-0.1.15-alpha.exe",
+  "sha256": "ed26307b9cedc22d1eacfdeaa6f8b907b7866a47799d1eef84976a79a99912fd",
+  "size": 18627884,
+  "notes": "- Throttle page: when the simulator does not provide the PFD page, the engine display is now redrawn in the aircraft's own layout (EPR dials with limit and lever marks, rating mode, N1, ITT dials with redline, N2, fuel flow, oil, fuel tanks, SAT/TAT, starter) instead of plain bars. Units follow the aircraft's kg/lb setting.\n- Throttle page: the engine display updates up to ten times a second while the page is open; only the display is redrawn, so the rest of the station stays responsive.\n- The station always starts on the overview page.\n- Situation map and live weather map: with a SimBrief user in Settings, a route button draws the latest SimBrief plan (fixes, T/C, T/D) when the aircraft is near its departure or destination.\n- Random failure: choose the systems and how many failures to arm; failures that act on the same switch or tank are not combined.\n- Maps: country borders.\n- Fixed: the web pages could show old values when the checklist queue held two titles.",
+  "published": "2026-12-13T00:28:57Z"
  },
- "sig": "Bfz07TFAzX0+dAIWp8COjgEMHg62uqNa35g5QzhjAInRAga599dEdjK4DE66hr3r0cuMiJMSCW41dWNsNKEyBA=="
+ "sig": "W40KIr1g1qbcYlRatWET1sY+zIgsh1iA9X7DM17X1yrHYi/4S6rW6qkbeF2ROvfJDGhxZrjvXFe/zMZuDT3eAw=="
 }
